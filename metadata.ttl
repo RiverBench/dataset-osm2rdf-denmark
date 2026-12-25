@@ -111,10 +111,10 @@ The elements were shuffled to ensure that, regardless of the size of the selecte
         ] ;
     ] ;
     rb:conformsToRdf11 true ; # true or false
-    rb:conformsToRdfStarDraft_20211217 true ; # true or false
+    rb:conformsToRdf12 true ; # true or false
     rb:usesGeneralizedRdfDatasets false ; # true or false
     rb:usesGeneralizedTriples false ; # true or false
-    rb:usesRdfStar false ; # true or false
+    rb:usesTripleTerms false ; # true or false
     
     # Add any additional metadata here
     # Examples of useful properties:
